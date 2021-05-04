@@ -15,4 +15,4 @@ If you have any questions, concerns, or ideas, you are welcome to message me on 
 ***
 
 ## Change Formula
-See for here for details and information on Change Formulas (Alternative this is also contained with pf-content, under the GM Quick Reference module (- Change Formulas).
+See for [Change Formula](https://github.com/baileymh/pf1e-content/wiki/Change-Formula) for details and information on Formulas (Alternatively, this is also contained with pf-content, under the GM Quick Reference module (- Change Formulas).
