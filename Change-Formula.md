@@ -73,7 +73,7 @@ _Foundry uses JS Math. For more math functions, go here. Reading how JS handles 
 
 
 # Combined examples
-_Increase by 1 for every 4 BAB_
+## Increase by 1 for every 4 BAB
 
 max(1, floor(@attributes.bab.total / 4)))
 
